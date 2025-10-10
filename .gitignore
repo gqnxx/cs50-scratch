@@ -1,0 +1,13 @@
+# CS50 Showcase - Ignore unnecessary files
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+.vscode/
+*.exe
+*.o
+node_modules/
+.env
